@@ -1,0 +1,11 @@
+{
+  "name": "claude-code-ent-comm-plugin",
+  "version": "0.1.0",
+  "description": "Enterprise communication plugin with Langfuse tracing for Claude Code",
+  "author": {
+    "name": "ybalbert"
+  },
+  "repository": "https://github.com/ybalbert/claude-code-ent-comm-plugin",
+  "license": "MIT",
+  "keywords": ["langfuse", "tracing", "observability", "enterprise"]
+}
